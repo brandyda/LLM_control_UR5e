@@ -1,0 +1,482 @@
+[
+  {
+    "instruction": "Navigate to the battery No.1 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 1,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Proceed to the battery No.1 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 1,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Head to the battery No.2 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 2,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Advance to the battery No.2 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 2,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Travel to the battery No.3 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 3,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Approach the battery No.3 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 3,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Direct to the battery No.4 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 4,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Shift to the battery No.4 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 4,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Return to the battery No.1 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 1,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Navigate to the battery No.5 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 5,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Proceed to the battery No.5 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 5,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Head to the battery No.6 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 6,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Advance to the battery No.6 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 6,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Travel to the battery No.7 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 7,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Approach the battery No.7 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 7,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "TDirect to the battery No.8 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 8,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Shift to the battery No.8 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 8,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Return to the battery No.5 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 5,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Navigate to the battery No.9 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 9,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Proceed to the battery No.9 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 9,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Head to the battery No.10 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 10,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Advance to the battery No.10 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 10,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Travel to the battery No.11 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 11,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Approach the battery No.11 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 11,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Direct to the battery No.12 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 12,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Shift to the battery No.12 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 12,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Return to the battery No.9 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 9,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Navigate to the battery No.13 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 13,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Proceed to the battery No.13 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 13,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Head to the battery No.14 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 14,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Advance to the battery No.14 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 14,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Travel to the battery No.15 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 15,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Approach the battery No.15 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 15,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Direct to the battery No.16 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 16,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Shift to the battery No.16 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 16,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Return to the battery No.17 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 17,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Navigate to the battery No.17 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 17,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Proceed to the battery No.17 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 17,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Head to the battery No.18 area for waiting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 18,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Advance to the battery No.18 gripping point.",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 18,
+          "target_position": "gripping"
+        }
+      }
+    }
+  }
+]

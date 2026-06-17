@@ -1,0 +1,92 @@
+[
+  {
+    "instruction": "Switch into external force control mode.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_external_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Enable external force mode for disassembly.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_external_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Change system to external force control.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_external_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Activate external force control for operation.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_external_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Turn on external force control mode.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_external_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Switch into LLM-based control mode.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_llm_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Enable large language model control for disassembly.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_llm_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Change system to LLM control mode.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_llm_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Activate LLM-based control mode.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_llm_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Turn on large language model control.",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_llm_mode",
+        "arguments": {}
+      }
+    }
+  }
+]

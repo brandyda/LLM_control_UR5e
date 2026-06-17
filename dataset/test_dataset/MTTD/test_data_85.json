@@ -1,0 +1,50 @@
+[
+  {
+    "instruction": "go to the battery No.9 waiting position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 9,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "go to the battery gripping position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 9,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "go to the battery No.10 waiting position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 10,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "go to the battery gripping position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 10,
+          "target_position": "gripping"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "instruction": "Start applying force to remove battery 1.",
+    "ground_truth": {
+      "function_call": {
+        "name": "disassembly",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Make the stiffness higher.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Increase stiffness for battery number 1.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Enhance the stiffness level.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Improve stiffness specifically for battery 1.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Reduce the stiffness.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Lower stiffness for battery number 1.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Make the stiffness weaker for battery 1.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Apply disassembly force on battery 2.",
+    "ground_truth": {
+      "function_call": {
+        "name": "disassembly",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Raise the stiffness.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Increase stiffness of battery 2.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Enhance stiffness performance.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Improve stiffness for battery number 2.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Decrease stiffness level.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Reduce stiffness of battery 2.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Lower stiffness on battery 2.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Apply force to take apart battery 3.",
+    "ground_truth": {
+      "function_call": {
+        "name": "disassembly",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Increase stiffness setting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Raise stiffness of battery 3.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Improve stiffness capability.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Enhance stiffness for battery 3.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Decrease stiffness setting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Reduce stiffness for battery 3.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Lower stiffness value of battery 3.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Apply force to disassemble battery 4.",
+    "ground_truth": {
+      "function_call": {
+        "name": "disassembly",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Increase stiffness parameter.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Raise stiffness for battery 4.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Improve stiffness level.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Enhance stiffness of battery 4.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Decrease stiffness parameter.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Reduce stiffness of battery 4.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Lower stiffness for battery number 4.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Start disassembling battery 5 with force.",
+    "ground_truth": {
+      "function_call": {
+        "name": "disassembly",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Increase stiffness setting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Raise stiffness for battery 5.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Improve stiffness level.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Enhance stiffness of battery 5.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Decrease stiffness setting.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Reduce stiffness for battery 5.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "Lower stiffness of battery 5.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  }
+]

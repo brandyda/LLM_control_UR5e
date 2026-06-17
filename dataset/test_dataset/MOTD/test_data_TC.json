@@ -1,0 +1,92 @@
+[
+  {
+    "instruction": "Please open the gripper.",
+    "ground_truth": {
+      "function_call": {
+        "name": "open_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Fully expand the gripper.",
+    "ground_truth": {
+      "function_call": {
+        "name": "open_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Let the gripper release.",
+    "ground_truth": {
+      "function_call": {
+        "name": "open_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Initiate the opening of the gripper.",
+    "ground_truth": {
+      "function_call": {
+        "name": "open_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Execute gripper opening.",
+    "ground_truth": {
+      "function_call": {
+        "name": "open_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Please close the gripper.",
+    "ground_truth": {
+      "function_call": {
+        "name": "close_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Fully shut the gripper.",
+    "ground_truth": {
+      "function_call": {
+        "name": "close_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Let the gripper grip tightly.",
+    "ground_truth": {
+      "function_call": {
+        "name": "close_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Initiate the closing of the gripper.",
+    "ground_truth": {
+      "function_call": {
+        "name": "close_gripper",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Execute gripper closing.",
+    "ground_truth": {
+      "function_call": {
+        "name": "close_gripper",
+        "arguments": {}
+      }
+    }
+  }
+]

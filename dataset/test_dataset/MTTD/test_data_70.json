@@ -1,0 +1,57 @@
+[
+  {
+    "instruction": "go to battery No.30 waiting position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 30,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "go to battery No.30 gripping position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 30,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "apply force to disassemble",
+    "ground_truth": {
+      "function_call": {
+        "name": "disassembly",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "increase the stiffness",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "decrease the stiffness.",
+    "ground_truth": {
+      "function_call": {
+        "name": "change_stiffness",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    }
+  }
+]

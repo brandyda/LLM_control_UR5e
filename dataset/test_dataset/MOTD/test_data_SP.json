@@ -1,0 +1,92 @@
+[
+  {
+    "instruction": "Stop immediately.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Halt all movements.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Stop the disassembly process.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Abort the current task.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "End the operation.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Finish all movements.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Terminate disassembly.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Abort execution.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Stop all actions now.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "Terminate the current process.",
+    "ground_truth": {
+      "function_call": {
+        "name": "stop",
+        "arguments": {}
+      }
+    }
+  }
+]

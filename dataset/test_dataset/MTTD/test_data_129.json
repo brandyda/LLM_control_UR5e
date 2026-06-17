@@ -1,0 +1,44 @@
+[
+  {
+    "instruction": "go to battery No.9 waiting position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 9,
+          "target_position": "waiting"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "go to battery No.9 gripping position",
+    "ground_truth": {
+      "function_call": {
+        "name": "move_to_targetposition",
+        "arguments": {
+          "battery_id": 9,
+          "target_position": "gripping"
+        }
+      }
+    }
+  },
+  {
+    "instruction": "switch to LLM control mode",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_llm_mode",
+        "arguments": {}
+      }
+    }
+  },
+  {
+    "instruction": "switch to external force control mode",
+    "ground_truth": {
+      "function_call": {
+        "name": "switch_external_mode",
+        "arguments": {}
+      }
+    }
+  }
+]
